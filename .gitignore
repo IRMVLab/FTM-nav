@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets & scene files
+gibson_habitat/
+pointnav_gibson_v1/
+*.pkl
+# Model checkpoints & weights
+*.pt
+*.pth
+checkpoints/
+*.mat
+# Runtime outputs, logs, and generated media
+/data/
+*.log
+*.mp4
+testjson0 (copy)/
+testjson_9x90/
+g/
+f/
+*.png
+# Python caches & OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.swp
+*.swo
+.ipynb_checkpoints/
